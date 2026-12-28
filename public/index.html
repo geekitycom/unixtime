@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unixtime</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/style.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <h1><img src="/clock-three-svgrepo-com.svg" alt="" width="32" height="32"> Unixtime</h1>
+
+    <noscript><p class="card">Unixtime needs JavaScript to convert times.</p></noscript>
+
+    <unixtime-converter>
+      <section class="card">
+        <h2>Settings</h2>
+        <div class="settings">
+          <div>
+            <label for="region">Region</label>
+            <select id="region" name="region" autocomplete="off"></select>
+          </div>
+          <div>
+            <label for="city">City</label>
+            <select id="city" name="city" autocomplete="off"></select>
+          </div>
+          <div class="shortcuts zone-shortcuts" data-zone-shortcuts></div>
+          <div class="text-format">
+            <label for="text-format">Text Format</label>
+            <input id="text-format" name="text-format" value="YYYY-MM-DD HH:mm:ss z" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="shortcuts format-shortcuts">
+            <button type="button" class="shortcut" data-format="YYYY-MM-DDTHH:mm:ssZ">ISO 8601</button>
+            <button type="button" class="shortcut" data-format="lll">Local</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Convert</h2>
+        <div class="convert">
+          <div>
+            <label for="unixtime">Unixtime</label>
+            <input id="unixtime" name="unixtime" autocomplete="off" spellcheck="false">
+            <div class="shortcuts">
+              <button type="button" class="shortcut" data-action="midnight">Midnight</button>
+              <button type="button" class="shortcut" data-action="now">Now</button>
+            </div>
+          </div>
+          <div>
+            <label for="text-time">Text Time</label>
+            <input id="text-time" name="text-time" autocomplete="off" spellcheck="false">
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" data-action="to-unixtime">Convert to Unixtime</button>
+          <button type="button" data-action="to-text">Convert to Text Time</button>
+        </div>
+      </section>
+    </unixtime-converter>
+
+    <footer><a class="shortcut" href="https://github.com/geekitycom/unixtime">View Source</a></footer>
+  </body>
+</html>
