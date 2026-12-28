@@ -1,0 +1,12 @@
+# The site is the public/ folder, served as is. The command overrides any build
+# command set in the Netlify UI.
+[build]
+  publish = "public"
+  command = "echo 'Static site, nothing to build'"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    Referrer-Policy = "no-referrer"
+    X-Content-Type-Options = "nosniff"
