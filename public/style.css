@@ -1,7 +1,6 @@
 *, ::before, ::after { box-sizing: border-box; }
 
 body {
-  max-width: 1536px;
   margin: 0 auto;
   padding: 1rem;
   background: #f3f4f6;
@@ -111,3 +110,9 @@ footer { display: flex; justify-content: flex-end; }
   .zone-shortcuts { order: 2; }
   .format-shortcuts { order: 3; }
 }
+
+@media (min-width: 640px) { body { max-width: 640px; } }
+@media (min-width: 768px) { body { max-width: 768px; } }
+@media (min-width: 1024px) { body { max-width: 1024px; } }
+@media (min-width: 1280px) { body { max-width: 1280px; } }
+@media (min-width: 1536px) { body { max-width: 1536px; } }
